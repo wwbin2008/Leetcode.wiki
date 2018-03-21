@@ -1,9 +1,9 @@
 # Leetcode Questions
 ## Array
-[[Question 1]]
+[[Question 1: Two Sum]]
 
-[[Question 26]]
+[[Question 26: Remove Duplicates from Sorted Array]]
 
-[[Question 27]]
+[[Question 27: Remove Element]]
 
-[[Question 35]]
+[[Question 35: Search Insert Position]]
