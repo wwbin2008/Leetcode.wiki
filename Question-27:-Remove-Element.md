@@ -17,10 +17,15 @@ Your function should return length = 2, with the first two elements of nums bein
 special solution:
 
 def removeElement(self, nums, val):
+
     try:
+
         while True:
+
             nums.remove(val)
+
     except:
+
         return len(nums)
 
 
