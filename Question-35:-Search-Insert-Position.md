@@ -21,3 +21,24 @@ Input: [1,3,5,6], 0
 Output: 0
 
 ---
+**Binary Search Question**
+
+1. 二分查找适用于有序数组 
+
+2. 等与判断尽量放在else里最后判断，但毕竟数组中不相等的情况更多，如果每次循环都判断一下是否相等，将耗费时间 
+
+3. 至于left < right还是left <= right，我认为要视情况而定，大部分情况可以用left <= right 
+
+4. 对于包含N个元素的表，整个查找过程大约要经过log(2)N次比较。（时间复杂度）
+
+[[https://github.com/julycoding/The-Art-Of-Programming-By-July/blob/master/ebook/zh/04.01.md]]
+
+
+
+
+
+
+
+
+
+
