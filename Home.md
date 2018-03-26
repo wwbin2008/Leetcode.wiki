@@ -20,4 +20,8 @@ A[mid] ==, <, >
 
 A[start] A[end] ? target
 
+[[http://www.cnblogs.com/grandyang/p/6854825.html]]
+
+[[https://simpleandstupid.com/2014/12/23/%E5%85%B3%E4%BA%8E%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE%E7%9A%84%E6%80%BB%E7%BB%93/]]
+
 [[Question 35: Search Insert Position]]
