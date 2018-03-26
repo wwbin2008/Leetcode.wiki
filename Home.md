@@ -10,4 +10,14 @@
 
 ## Binary Search
 
+**template:** 
+
+start + 1 < end
+
+mid=start + (end - start) / 2
+
+A[mid] ==, <, >
+
+A[start] A[end] ? target
+
 [[Question 35: Search Insert Position]]
