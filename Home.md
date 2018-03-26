@@ -8,6 +8,14 @@
 
 [[Question 53：Maximum Subarray]]
 
+[[Question 66: Plus One]]
+
+[[Question 88: Merge Sorted Array]]
+
+
+
+
+
 ## Binary Search
 
 **template:** 
