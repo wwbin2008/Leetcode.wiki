@@ -6,6 +6,8 @@
 
 [[Question 27: Remove Element]]
 
-[[Question 35: Search Insert Position]]
-
 [[Question 53：Maximum Subarray]]
+
+## Binary Search
+
+[[Question 35: Search Insert Position]]
