@@ -17,6 +17,7 @@ In this case, no transaction is done, i.e. max profit = 0.
 
 ---
 We need to find the largest peak following the smallest valley.
+
 define minprice and maxprofit
 
 
