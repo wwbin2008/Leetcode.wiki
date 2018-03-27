@@ -12,7 +12,13 @@
 
 [[Question 88: Merge Sorted Array]]
 
+[[Question 118: Pascal's Triangle]]
 
+[[Question 119: Pascal's Triangle II]]
+
+[[Question 121: Best Time to Buy and Sell Stock]]
+
+[[Question 122: Best Time to Buy and Sell Stock II]]
 
 
 
