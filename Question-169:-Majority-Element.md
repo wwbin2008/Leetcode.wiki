@@ -4,7 +4,7 @@ You may assume that the array is non-empty and the majority element always exist
 
 ---
 
-Could use hash table.
+Could use hash table. (o(n))
 
 Sorting is a clever idea. (sorting in Python is o(nlogn) time complexity), this method is efficient.
 
