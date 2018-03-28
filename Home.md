@@ -20,6 +20,14 @@
 
 [[Question 122: Best Time to Buy and Sell Stock II]]
 
+[[Question 169: Majority Element]]
+
+[[Question 189: Rotate Array]]
+
+[[Question 217: Contains Duplicate]]
+
+[[Question 219: Contains Duplicate II]]
+
 
 
 ## Binary Search
