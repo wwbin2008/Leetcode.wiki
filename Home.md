@@ -47,3 +47,26 @@ A[start] A[end] ? target
 [关于二分查找(Binary Search)及其变种形式的总结](https://simpleandstupid.com/2014/12/23/%E5%85%B3%E4%BA%8E%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE%E7%9A%84%E6%80%BB%E7%BB%93)
 
 [[Question 35: Search Insert Position]]
+
+
+## String
+
+[[Question 13: Roman to Integer]]
+
+[[Question 14: Longest Common Prefix]]
+
+[[Question 20: Valid Parentheses]]
+
+[[Question 28: Implement strStr()]]
+
+[[Question 38: Count and Say]]
+
+[[Question 58: Length of Last Word]]
+
+[[Question 67: Add Binary]]
+
+[[Question 125: Valid Palindrome]]
+
+
+
+
