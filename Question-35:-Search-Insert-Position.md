@@ -33,7 +33,7 @@ Output: 0
 
 [[https://github.com/julycoding/The-Art-Of-Programming-By-July/blob/master/ebook/zh/04.01.md]]
 
-
+用模板，最后还是要判断，只需考虑最后的情况
 
 
 
