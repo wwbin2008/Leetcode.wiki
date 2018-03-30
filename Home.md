@@ -48,6 +48,10 @@ A[start] A[end] ? target
 
 [[Question 35: Search Insert Position]]
 
+[[Question 69：Sqrt(x)]]
+
+[[Question 167：Two Sum II - Input array is sorted]]
+
 
 ## String
 
