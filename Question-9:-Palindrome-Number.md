@@ -12,7 +12,7 @@ You could also try reversing an integer. However, if you have solved the problem
 There is a more generic way of solving this problem.
 
 ---
-reverse a integer: y = y*10 + tmp%10
+reverse a integer x: y = y*10 + x%10
 
 no need to consider overflow in Python
 
