@@ -71,6 +71,20 @@ A[start] A[end] ? target
 
 [[Question 125: Valid Palindrome]]
 
+## Math
 
+[[Question 7: Reverse Integer]]
 
+[[Question 9: Palindrome Number]]
 
+[[Question 168: Excel Sheet Column Title]]
+
+[[Question 171: Excel Sheet Column Number]]
+
+[[Question 172: Factorial Trailing Zeroes]]
+
+[[Question 202: Happy Number]]
+
+[[Question 204: Count Primes]]
+
+[[Question 231: Power of Two]]
