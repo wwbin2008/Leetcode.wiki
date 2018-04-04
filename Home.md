@@ -89,7 +89,7 @@ A[start] A[end] ? target
 
 [[Question 231: Power of Two]]
 
-##Linked List
+## Linked List
 
 [[Question 21: Merge Two Sorted Lists]]
 
