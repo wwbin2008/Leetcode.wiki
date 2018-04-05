@@ -4,4 +4,4 @@ Follow up:
 Can you solve it without using extra space?
 
 ---
-could use hash table or two pointers.
+could use hash table O(n) or two pointers O(1).
