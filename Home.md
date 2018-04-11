@@ -131,6 +131,10 @@ A[start] A[end] ? target
 
 [[Question 235: Lowest Common Ancestor of a Binary Search Tree]]
 
+## Other Easy:
+
+[[Question 136: Single Number]]
+
 
 
 
