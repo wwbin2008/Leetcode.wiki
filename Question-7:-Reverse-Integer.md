@@ -21,19 +21,21 @@ Clever way:
 
 result=result*10+x%10
             
-x=x//10
+x=x//10 (This is a floor division operator,不会产生numerical results)
 
 Also we can reverse the string:
 
-        if x < 0:
+        if x>0: sign=1
 
-            x = int(str(x)[::-1][-1] + str(x)[::-1][:-1])
+        else: sign=-1
+        
+        x=x*sign
 
-        else:
+        result=int(str(x)[::-1])
 
-            x = int(str(x)[::-1])
+        result=result*sign
 
-Note: int(str(x)[::-1]) 后0自动消失
+
 
 
 
