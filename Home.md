@@ -1,3 +1,15 @@
+# Leetcode Nine Chapters
+## Binary Search
+
+
+
+
+
+
+
+
+
+
 # Leetcode Questions
 ## Array
 [[Question 1: Two Sum]]
