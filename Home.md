@@ -1,6 +1,6 @@
 # Leetcode Nine Chapters
 ## Binary Search
-
+[[Key Points]]
 
 
 
