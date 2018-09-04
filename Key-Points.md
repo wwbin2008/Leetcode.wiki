@@ -39,5 +39,15 @@ A[mid] ==, <, >
 
 A[start] A[end] ? target
 
+* 二分位置 之 OOXX
+
+一般会给你一个数组, 让你找数组中第一个/最后一个满足某个条件的位置, OOOOOOO...**OOXX**….XXXXXX
+
+
+
+
+
+
+
 
 
