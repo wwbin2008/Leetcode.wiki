@@ -2,7 +2,7 @@
 ## Binary Search
 [[Key Points]]
 
-[[Standard Questions]]
+[[Standard Questions (Binary Search)]]
 
 
 
