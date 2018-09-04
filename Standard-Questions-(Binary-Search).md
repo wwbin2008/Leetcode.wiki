@@ -14,7 +14,7 @@ For target = 6, return -1.
         if len(A)==0, return -1
         start=0
         end=len(A)-1
-        while (start + 1 < end):
+        while start + 1 < end:
               mid=start + (start-end)/2
               if A[mid]==target: return mid
               elif A[mid]<target: start=mid
