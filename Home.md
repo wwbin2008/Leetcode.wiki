@@ -20,7 +20,7 @@
 
 [[Search in Rotated Sorted Array]]
 
-
+[[rotate array]]
 
 # Leetcode Questions
 ## Array
