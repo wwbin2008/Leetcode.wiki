@@ -24,7 +24,7 @@
 
 ## Linked List & Array
 
-[[Key Points]]
+[[Key Points1]]
 
 
 
