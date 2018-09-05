@@ -12,3 +12,25 @@ Output: 1->1->2->3->4->4
 
 每次2路归并的时候，就是这题了，自己的思维老是限制在了两个链表里面，让两个链表互相修改next，而没有想过跳出来，用一个新的链表组成。
 
+        if not l1: return l2
+        if not l2: return l1
+        temp=result=ListNode(0)
+        while l1 and l2:
+            if l1.val<=l2.val: 
+                temp.next=l1
+                l1=l1.next
+                temp=temp.next
+            else: 
+                temp.next=l2
+                l2=l2.next
+                temp=temp.next
+        if l1 is None: temp.next=l2
+        else: temp.next=l1
+        return result.next
+
+开头注意 if not
+
+temp.next=l1 not l1.val (l1赋值给temp不是了l1 value)
+
+别忘了temp=temp.next
+
