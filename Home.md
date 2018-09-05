@@ -22,6 +22,12 @@
 
 [[rotate array]]
 
+## Linked List & Array
+
+[[Key Points]]
+
+
+
 # Leetcode Questions
 ## Array
 [[Question 1: Two Sum]]
