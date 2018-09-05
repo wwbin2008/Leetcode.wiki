@@ -41,6 +41,8 @@ return [3, 4].
 
 先找左再找右，一定会逼近最左或者最后
 
+注意< and <= when look for target
+
 
 
 
