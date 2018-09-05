@@ -26,7 +26,13 @@
 
 [[Key Points1]]
 
+[[Partition List]]
 
+[[Swap Nodes in Pairs]]
+
+[[Reorder List]]
+
+[[Rotate List]]
 
 # Leetcode Questions
 ## Array
