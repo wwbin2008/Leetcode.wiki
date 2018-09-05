@@ -30,20 +30,15 @@ Explanation: Your function can return either index number 1 where the peak eleme
 
     def findPeak(self, A):
         # write your code here
-        start, end = 1, len(A) - 2
+        start, end = 0, len(nums) - 1
         while start + 1 <  end:
             mid = (start + end) / 2
-            if A[mid] < A[mid - 1]:
-                end = mid
-            elif A[mid] < A[mid + 1]:
+            if nums[mid] < nums[mid + 1]:
                 start = mid
-            else:
-                end = mid
+            else: end=mid
 
-        if A[start] < A[end]:
+        if nums[start] < nums[end]:
             return end
         else:
-            return start
-
-skip the first and last element (infinity). determine in last step
+            return start     
 
