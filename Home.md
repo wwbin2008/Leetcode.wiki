@@ -8,6 +8,18 @@
 
 [[Search In a Big Sorted Array]]
 
+[[Find Minimum in Rotated Sorted Array]]
+
+[[Search for a Range]]
+
+[[Maximum Number in Mountain Sequence]]
+
+[[Find Peak Element]]
+
+[[Search a 2D Matrix]]
+
+
+
 
 
 # Leetcode Questions
