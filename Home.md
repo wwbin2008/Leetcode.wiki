@@ -10,7 +10,7 @@
 
 [[Find Minimum in Rotated Sorted Array]]
 
-[[Search for a Range (same for total occurrence of target]]
+[[Search for a Range (same for total occurrence of target)]]
 
 [[Maximum Number in Mountain Sequence]]
 
