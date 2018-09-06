@@ -4,3 +4,6 @@ linked list is composed of two parts, 要改变链表需要改node.next，直接
 
 linked list 经常先定义一个Dummy Node， 好处是可以改变dummy后链表结构，但是链表永远有头
 
+---
+
+merge sorted array, B 并入 A, 从大到小存
