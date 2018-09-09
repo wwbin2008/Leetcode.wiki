@@ -107,6 +107,9 @@ A[start] A[end] ? target
 
 [[Question 125: Valid Palindrome]]
 
+[[Question 796: Rotate String]]
+
+
 ## Math
 
 [[Question 7: Reverse Integer]]
