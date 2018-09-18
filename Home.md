@@ -37,6 +37,7 @@
 ## Binary Tree
 [[Key Points2]]
 
+## Merge Sort / Quick Sort
 
 # Leetcode Questions
 ## Array
