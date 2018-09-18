@@ -35,7 +35,7 @@
 [[Rotate List]]
 
 ## Binary Tree
-[[Key Points]]
+[[Key Points2]]
 
 
 # Leetcode Questions
