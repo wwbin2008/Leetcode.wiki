@@ -37,6 +37,10 @@
 ## Binary Tree
 [[Key Points2]]
 
+[[Breadth First Search]]
+
+[[Depth First Search]]
+
 [[Traverse\Divide and Conquer a Binary Tree]]
 
 ## Merge Sort / Quick Sort
