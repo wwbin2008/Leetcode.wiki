@@ -9,6 +9,8 @@
 ---
 什么时候应该使用BFS？
 
+使用队列作为主要的数据结构 Queue
+
 图的遍历 Traversal in Graph
 
 • 层级遍历 Level Order Traversal
