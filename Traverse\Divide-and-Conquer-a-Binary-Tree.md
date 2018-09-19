@@ -1,4 +1,4 @@
-[[Definition]](https://www.geeksforgeeks.org/tree-traversals-inorder-preorder-and-postorder/)
+[Definition](https://www.geeksforgeeks.org/tree-traversals-inorder-preorder-and-postorder/)
 
 (a) Inorder (Left, Root, Right) : 4 2 5 1 3
 
