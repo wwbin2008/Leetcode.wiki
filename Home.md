@@ -37,6 +37,8 @@
 ## Binary Tree
 [[Key Points2]]
 
+[[Traverse\Divide and Conquer a Binary Tree]]
+
 ## Merge Sort / Quick Sort
 
 # Leetcode Questions
