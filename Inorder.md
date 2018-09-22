@@ -15,7 +15,7 @@ class Solution:
 
  use stack:
 
-[https://www.youtube.com/watch?v=nzmtCFNae9k]
+[Solution](https://www.youtube.com/watch?v=nzmtCFNae9k)
   
         res=[]
         stack=[]
