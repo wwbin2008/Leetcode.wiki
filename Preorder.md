@@ -10,22 +10,18 @@ class TreeNode:
 
 class Solution:
  
-    @param root: The root of binary tree.
+    def inorderTraversal(self, root):
+        res=[]
+        self.traverse(root,res)
+        return res
 
-    @return: Preorder in ArrayList which contains node values.
-
-
-    def preorderTraversal(self, root):
-        self.results = []
-        self.traverse(root)
-        return self.results
-        
-    def traverse(self, root):
+    def traverse(self,root,res):
         if root is None:
-            return
-        self.results.append(root.val)
-        self.traverse(root.left)
-        self.traverse(root.right)
+            return 
+        res.append(root.val)
+        self.traverse(root.left,res)        
+        self.traverse(root.right,res)
+
 ---
 # Version 1: Non-Recursion 
 
