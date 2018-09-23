@@ -32,16 +32,15 @@ class Solution:
     @return: Preorder in list which contains node values.
  
     def preorderTraversal(self, root):
-        if root is None:
-            return []
-        stack = [root]
-        preorder = []
-        while stack:
-            node = stack.pop()
-            preorder.append(node.val)
-            if node.right:
-                stack.append(node.right)
-            if node.left:
-                stack.append(node.left)
-        return preorder
+        stack = []
+        result = []
+        while root or stack:
+            if root:
+                result.append(root.val)
+                stack.append(root)
+                root=root.left
+            else:
+                root=stack.pop()
+                root=root.right
+        return result
 
