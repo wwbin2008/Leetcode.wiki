@@ -45,6 +45,10 @@
 
 ## Merge Sort / Quick Sort
 
+[[Merge Sort / Quick Sort]]
+
+[[HashTable / HashMap]]
+
 # Leetcode Questions
 ## Array
 [[Question 1: Two Sum]]
