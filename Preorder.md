@@ -22,6 +22,22 @@ class Solution:
         self.traverse(root.left,res)        
         self.traverse(root.right,res)
 
+
+    def inorderTraversal(self, root):
+        self.res=[]
+        self.Helper(root)
+        return self.res
+    
+    def Helper(self,root):
+        if not root:
+            return
+        self.res.append(root.val)
+        self.Helper(root.left)
+        self.Helper(root.right)
+        """
+#不用重新定义res了
+
+
 ---
 # Version 1: Non-Recursion 
 
